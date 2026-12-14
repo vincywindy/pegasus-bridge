@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 483" width="1120" height="483" role="img" aria-label="一份游戏库，网页和掌机都能访问" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>一份游戏库，网页和掌机都能访问</title>
+<defs>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" fill="#34455E"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="483" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="483" rx="20" fill="url(#p)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="95" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<path d="M43 94 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="42" y="62" font-size="30" fill="#63E9C8" font-weight="700" text-anchor="start">01</text>
+<text x="105" y="61" font-size="31" fill="#F7FAF8" font-weight="700" text-anchor="start">一份游戏库，网页和掌机都能访问</text>
+<text x="1075" y="58" font-size="19" fill="#BED0E2" font-weight="700" text-anchor="end" font-family="Consolas, Menlo, monospace">PEGASUS BRIDGE</text>
+<path d="M83 198Q83 181 100 181H157L177 202H271Q288 202 288 219V320H83Z" stroke-linecap="round" stroke-linejoin="round" fill="#87B9FF" stroke="none" stroke-width="2" />
+<rect x="83" y="215" width="205" height="112" rx="13" fill="#071326" stroke="#87B9FF" stroke-width="3"/>
+<rect x="112" y="199" width="141" height="102" rx="6" fill="#BED0E2" stroke="none" stroke-width="2"/>
+<rect x="126" y="184" width="142" height="108" rx="6" fill="#F7FAF8" stroke="none" stroke-width="2"/>
+<rect x="145" y="199" width="102" height="7" rx="3" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="145" y="216" width="67" height="7" rx="3" fill="#41546C" stroke="none" stroke-width="2"/>
+<path d="M79 242H291L280 317Q279 330 266 330H95Q83 330 82 319Z" stroke-linecap="round" stroke-linejoin="round" fill="#87B9FF" stroke="none" stroke-width="2" />
+<text x="185" y="296" font-size="29" fill="#071326" font-weight="700" text-anchor="middle">天马 G</text>
+<rect x="452" y="157" width="212" height="179" rx="15" fill="#071326" stroke="#63E9C8" stroke-width="3"/>
+<rect x="466" y="174" width="184" height="131" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<rect x="480" y="187" width="158" height="27" rx="4" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="496" cy="201" r="4" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="597" y="197" width="26" height="7" rx="3" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="480" y="226" width="158" height="27" rx="4" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="496" cy="240" r="4" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="597" y="236" width="26" height="7" rx="3" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="480" y="265" width="158" height="27" rx="4" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="496" cy="279" r="4" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="597" y="275" width="26" height="7" rx="3" fill="#41546C" stroke="none" stroke-width="2"/>
+<circle cx="633" cy="320" r="5" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="471" y="333" width="25" height="8" rx="1" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="617" y="333" width="25" height="8" rx="1" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="819" y="129" width="225" height="118" rx="8" fill="#1A2C43" stroke="#FFCA76" stroke-width="3"/>
+<circle cx="832" cy="142" r="3" fill="#FF7466" stroke="none" stroke-width="2"/>
+<circle cx="845" cy="142" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<circle cx="858" cy="142" r="3" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<rect x="830" y="154" width="203" height="82" rx="4" fill="#071326" stroke="none" stroke-width="2"/>
+<path d="M915 173L915 217L951 195Z" stroke-linecap="round" stroke-linejoin="round" fill="#FFCA76" stroke="none" stroke-width="2" />
+<rect x="795" y="268" width="274" height="90" rx="25" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<rect x="855" y="275" width="154" height="76" rx="8" fill="#071326" stroke="none" stroke-width="2"/>
+<path d="M811 314H839M825 300V328" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#071326" stroke-width="8" />
+<circle cx="1039" cy="301" r="6" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="1039" cy="325" r="6" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="1027" cy="313" r="6" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="1051" cy="313" r="6" fill="#071326" stroke="none" stroke-width="2"/>
+<rect x="882" y="319" width="97" height="8" rx="4" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="882" y="319" width="66" height="8" rx="4" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<text x="932" y="304" font-size="15" fill="#63E9C8" font-weight="700" text-anchor="middle">CONTINUE</text>
+<path d="M302 265 H426" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<path d="M414 255 L426 265 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<text x="363" y="237" font-size="22" fill="#63E9C8" font-weight="600" text-anchor="middle">复制</text>
+<path d="M694 222 H790" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<path d="M778 212 L790 222 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<path d="M782 293 H692" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<path d="M704 283 L692 293 l12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<text x="741" y="267" font-size="21" fill="#FFCA76" font-weight="600" text-anchor="middle">同步</text>
+<text x="185" y="401" font-size="26" fill="#F7FAF8" font-weight="700" text-anchor="middle">电脑硬盘或 NAS</text>
+<text x="185" y="444" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="middle">只读原包与配置</text>
+<text x="558" y="401" font-size="26" fill="#F7FAF8" font-weight="700" text-anchor="middle">NAS 上的 RomM</text>
+<text x="558" y="444" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="middle">游戏库和个人存档分开存</text>
+<text x="932" y="401" font-size="26" fill="#F7FAF8" font-weight="700" text-anchor="middle">浏览器与安卓掌机</text>
+<text x="932" y="444" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="middle">同一账号，同一游戏版本</text>
+</svg>

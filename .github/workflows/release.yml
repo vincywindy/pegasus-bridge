@@ -1,0 +1,132 @@
+name: Verify, build and release
+on:
+  push:
+    branches: [main]
+    tags: ['v[0-9]*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: '1'
+
+jobs:
+  native:
+    name: ${{ matrix.target }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {runner: windows-2025, target: windows-x64, ext: .exe}
+          - {runner: ubuntu-22.04, target: linux-x64}
+          - {runner: ubuntu-24.04-arm, target: linux-arm64}
+          - {runner: macos-15, target: macos-arm64}
+          - {runner: macos-15-intel, target: macos-x64}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Check that source archives exclude video and subtitles
+        run: python scripts/bundle.py --check-source
+      - run: python -m unittest discover -s tests -v
+      - run: python -m pip install pyinstaller==6.22.3
+      - run: python -m PyInstaller --onefile --clean --name pegasus-bridge --paths . scripts/launcher.py
+      - run: python scripts/smoke.py dist/pegasus-bridge${{ matrix.ext }}
+      - run: python scripts/bundle.py ${{ matrix.target }}
+      - name: Build and exercise the NAS image
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python deploy.py --help
+          docker compose --env-file .env.example config --quiet
+          DB_PASSWORD=test-one DB_ROOT_PASSWORD=test-two AUTH_SECRET=test-three \
+            docker compose --env-file examples/romm/.env.example -f examples/romm/compose.yaml config --quiet
+          docker build -t pegasus-bridge:1 .
+          python scripts/smoke.py --docker
+          docker save pegasus-bridge:1 | gzip -1 > artifacts/pegasus-bridge-docker-${{ matrix.target }}.tar.gz
+      - name: Deploy RomM twice on an isolated hosted runner
+        if: matrix.target == 'linux-x64' && github.event_name != 'pull_request'
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(id -u)" != 0
+          test -z "$(docker ps -aq --filter label=com.docker.compose.project=pegasus-romm)"
+          test -z "$(docker volume ls -q --filter label=com.docker.compose.project=pegasus-romm)"
+          sandbox="$(mktemp -d "$RUNNER_TEMP/bridge-ci.XXXXXXXX")"
+          app="$sandbox/app"
+          source_dir="$sandbox/test source"
+          mkdir -p "$app/data" "$source_dir/Roms/GBA" "$sandbox/testromm/library"
+          git archive HEAD | tar -xf - -C "$app"
+          cd "$app"
+          cleanup() {
+            status=$?
+            if [[ -f examples/romm/.env ]]; then
+              (cd examples/romm && docker compose -p pegasus-romm down -v) || status=1
+            fi
+            rm -f .env examples/romm/.env
+            exit "$status"
+          }
+          trap cleanup EXIT
+          printf 'collection: GBA\ngame: CI Test\nfile: CI Test.gba\n' > "$source_dir/Roms/GBA/metadata.pegasus.txt"
+          printf 'Synthetic test data' > "$source_dir/Roms/GBA/CI Test.gba"
+          deploy=(python deploy.py --mode new --source "$source_dir" --library "$sandbox/testromm/library"
+                  --host 127.0.0.1 --port 18080 --execute)
+          "${deploy[@]}"
+          before="$(sha256sum .env examples/romm/.env)"
+          "${deploy[@]}"
+          test "$before" = "$(sha256sum .env examples/romm/.env)"
+          test "$(curl -sS --max-time 15 -o /dev/null -w '%{http_code}' http://127.0.0.1:18080/api/heartbeat)" = 200
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.target }}
+          path: |
+            artifacts/pegasus-bridge-${{ matrix.target }}.${{ runner.os == 'Windows' && 'zip' || 'tar.gz' }}
+            artifacts/pegasus-bridge-docker-${{ matrix.target }}.tar.gz
+          if-no-files-found: error
+          retention-days: 7
+  release:
+    needs: native
+    if: startsWith(github.ref, 'refs/tags/v') && github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Build the offline and plain Markdown deployment guides
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-audit --no-fund --prefix scripts/guide
+          node scripts/guide/build.cjs
+          cp artifacts/Pegasus-Bridge-Guide.html dist/
+          cp artifacts/Pegasus-Bridge-Guide.md dist/
+      - name: Publish verified archives and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: dist
+        shell: bash
+        run: |
+          set -euo pipefail
+          assets=(
+            pegasus-bridge-windows-x64.zip
+            pegasus-bridge-{linux-x64,linux-arm64,macos-x64,macos-arm64}.tar.gz
+            pegasus-bridge-docker-{linux-x64,linux-arm64}.tar.gz
+            Pegasus-Bridge-Guide.html
+            Pegasus-Bridge-Guide.md
+          )
+          sha256sum "${assets[@]}" > SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" "${assets[@]}" SHA256SUMS \
+            --verify-tag --title "Pegasus Bridge $GITHUB_REF_NAME" --notes-file ../CHANGELOG.md

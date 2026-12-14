@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 551" width="1120" height="551" role="img" aria-label="三个路径，指向同一个游戏库" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>三个路径，指向同一个游戏库</title>
+<defs>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" fill="#34455E"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="551" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="551" rx="20" fill="url(#p)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="95" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<path d="M43 94 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="42" y="62" font-size="30" fill="#63E9C8" font-weight="700" text-anchor="start">02</text>
+<text x="105" y="61" font-size="31" fill="#F7FAF8" font-weight="700" text-anchor="start">三个路径，指向同一个游戏库</text>
+<text x="1075" y="58" font-size="19" fill="#BED0E2" font-weight="700" text-anchor="end" font-family="Consolas, Menlo, monospace">PEGASUS BRIDGE</text>
+<text x="46" y="143" font-size="21" fill="#63E9C8" font-weight="600" text-anchor="start">NAS 宿主机</text>
+<text x="46" y="191" font-size="30" fill="#F7FAF8" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">/volume1/games/romm/library</text>
+<path d="M47 214H1073" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="46" y="262" font-size="21" fill="#87B9FF" font-weight="600" text-anchor="start">迁移容器</text>
+<text x="46" y="304" font-size="28" fill="#F7FAF8" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">/library</text>
+<text x="46" y="362" font-size="21" fill="#FFCA76" font-weight="600" text-anchor="start">RomM 容器</text>
+<text x="46" y="402" font-size="28" fill="#F7FAF8" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">/romm/library</text>
+<path d="M302 292 H349 V390 H302 M350 340 H410" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<path d="M365 340 H412" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<path d="M400 330 L412 340 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<rect x="442" y="237" width="630" height="195" rx="11" fill="#071326" stroke="#41546C" stroke-width="1"/>
+<text x="474" y="278" font-size="25" fill="#63E9C8" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">roms/gba/</text>
+<path d="M489 293 V395 M489 312 H520 M489 354 H520 M489 395 H520" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" />
+<text x="539" y="320" font-size="23" fill="#F7FAF8" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">Adventure.gba</text>
+<text x="539" y="362" font-size="23" fill="#F7FAF8" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">gamelist.xml</text>
+<text x="539" y="403" font-size="23" fill="#F7FAF8" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">covers/</text>
+<text x="1034" y="320" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="end">游戏</text>
+<text x="1034" y="362" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="end">标题和简介</text>
+<text x="1034" y="403" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="end">本地封面</text>
+<rect x="44" y="461" width="1026" height="59" rx="9" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="73" cy="490" r="13" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<path d="M67 490 l4 4 8 -9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#101C2F" stroke-width="3" />
+<text x="103" y="498" font-size="22" fill="#F7FAF8" font-weight="500" text-anchor="start">两份 .env 的 ROMM_LIBRARY 都填宿主机路径，结尾停在 library。</text>
+</svg>

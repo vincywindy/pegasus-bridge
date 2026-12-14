@@ -1,0 +1,29 @@
+services:
+  bridge:
+    image: pegasus-bridge:1
+    build: .
+    user: "${PUID:-1000}:${PGID:-1000}"
+    read_only: true
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=256m
+    volumes:
+      - type: bind
+        source: ${PEGASUS_SOURCE:?Set PEGASUS_SOURCE in .env}
+        target: /source
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${ROMM_LIBRARY:?Set ROMM_LIBRARY in .env}
+        target: /library
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data
+        target: /data
+        bind:
+          create_host_path: false

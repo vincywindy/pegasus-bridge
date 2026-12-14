@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pegasus-bridge"
+version = "1.0.1"
+description = "Offline Pegasus G to RomM migration tool with DAT-based arcade dependency repair"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+pegasus-bridge = "pegasus_bridge.cli:entry"
+
+[tool.setuptools]
+packages = ["pegasus_bridge"]

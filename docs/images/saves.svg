@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 576" width="1120" height="576" role="img" aria-label="换设备前，先确认服务器收到存档" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>换设备前，先确认服务器收到存档</title>
+<defs>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" fill="#34455E"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="576" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="576" rx="20" fill="url(#p)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="95" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<path d="M43 94 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="42" y="62" font-size="30" fill="#63E9C8" font-weight="700" text-anchor="start">04</text>
+<text x="105" y="61" font-size="31" fill="#F7FAF8" font-weight="700" text-anchor="start">换设备前，先确认服务器收到存档</text>
+<text x="1075" y="58" font-size="19" fill="#BED0E2" font-weight="700" text-anchor="end" font-family="Consolas, Menlo, monospace">PEGASUS BRIDGE</text>
+<path d="M177 175 V532" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M560 175 V532" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" stroke-dasharray="5 8"/>
+<path d="M940 175 V532" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" stroke-dasharray="5 8"/>
+<text x="177" y="150" font-size="24" fill="#87B9FF" font-weight="700" text-anchor="middle">网页</text>
+<text x="560" y="150" font-size="24" fill="#63E9C8" font-weight="700" text-anchor="middle">RomM</text>
+<text x="940" y="150" font-size="24" fill="#FFCA76" font-weight="700" text-anchor="middle">Argosy</text>
+<rect x="50" y="201" width="254" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<text x="177" y="234" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">游戏内保存 A</text>
+<path d="M318 225 H420" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#87B9FF" stroke-width="4" />
+<path d="M408 215 L420 225 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#87B9FF" stroke-width="4" />
+<rect x="434" y="201" width="252" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="462" cy="225" r="13" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<path d="M456 225 l4 4 8 -9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#101C2F" stroke-width="3" />
+<text x="577" y="234" font-size="22" fill="#63E9C8" font-weight="600" text-anchor="middle">已收到 A</text>
+<path d="M700 225 H802" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<path d="M790 215 L802 225 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<rect x="817" y="201" width="249" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<text x="940" y="234" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">启动并读取 A</text>
+<path d="M940 268V370 M930 359L940 370L950 359" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="3" />
+<rect x="778" y="297" width="314" height="50" rx="7" fill="#101C2F" stroke="none" stroke-width="2"/>
+<text x="935" y="329" font-size="21" fill="#FFCA76" font-weight="600" text-anchor="middle">推进进度，游戏内保存 B</text>
+<rect x="817" y="385" width="249" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<text x="940" y="417" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">Quit Game 退出</text>
+<path d="M802 410 H700" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<path d="M712 400 L700 410 l12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="4" />
+<rect x="434" y="385" width="252" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="462" cy="410" r="13" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<path d="M456 410 l4 4 8 -9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#101C2F" stroke-width="3" />
+<text x="577" y="417" font-size="22" fill="#63E9C8" font-weight="600" text-anchor="middle">已收到 B</text>
+<path d="M420 410 H318" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<path d="M330 400 L318 410 l12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<rect x="50" y="385" width="254" height="49" rx="8" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<text x="177" y="417" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">重新启动，读取 B</text>
+<text x="53" y="300" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start">A、B 是两个可辨认的游戏进度。</text>
+<text x="53" y="338" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start">例如分别停在第三关和第四关。</text>
+<rect x="46" y="479" width="1026" height="61" rx="9" fill="#071326" stroke="none" stroke-width="2"/>
+<circle cx="77" cy="509" r="13" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<text x="77" y="517" font-size="21" fill="#071326" font-weight="700" text-anchor="middle">!</text>
+<text x="105" y="517" font-size="21" fill="#F7FAF8" font-weight="600" text-anchor="start">如果仍显示 pending，先让这台设备联网并完成同步，再启动另一端。</text>
+</svg>

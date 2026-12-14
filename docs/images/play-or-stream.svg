@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 715" width="1120" height="715" role="img" aria-label="按下跳跃键，究竟是哪台机器在算？" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>按下跳跃键，究竟是哪台机器在算？</title>
+<defs>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" fill="#34455E"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="715" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="715" rx="20" fill="url(#p)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="95" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<path d="M43 94 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="42" y="62" font-size="30" fill="#63E9C8" font-weight="700" text-anchor="start">Q</text>
+<text x="105" y="61" font-size="31" fill="#F7FAF8" font-weight="700" text-anchor="start">按下跳跃键，究竟是哪台机器在算？</text>
+<text x="1075" y="58" font-size="19" fill="#BED0E2" font-weight="700" text-anchor="end" font-family="Consolas, Menlo, monospace">PEGASUS BRIDGE</text>
+<text x="44" y="147" font-size="26" fill="#63E9C8" font-weight="700" text-anchor="start">A    浏览器本地运行</text>
+<text x="335" y="146" font-size="23" fill="#63E9C8" font-weight="600" text-anchor="start">EmulatorJS</text>
+<rect x="889" y="119" width="180" height="38" rx="9" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<text x="979" y="145" font-size="19" fill="#101C2F" font-weight="700" text-anchor="middle">本教程用这一种</text>
+<rect x="128" y="193" width="94" height="93" rx="9" fill="#071326" stroke="#BED0E2" stroke-width="3"/>
+<rect x="139" y="205" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="215" r="3" fill="#BED0E2" stroke="none" stroke-width="2"/>
+<rect x="177" y="212" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="139" y="230" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="240" r="3" fill="#BED0E2" stroke="none" stroke-width="2"/>
+<rect x="177" y="237" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="139" y="255" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="265" r="3" fill="#BED0E2" stroke="none" stroke-width="2"/>
+<rect x="177" y="262" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="859" y="190" width="119" height="81" rx="7" fill="#071326" stroke="#63E9C8" stroke-width="3"/>
+<circle cx="871" cy="202" r="3" fill="#FF7466" stroke="none" stroke-width="2"/>
+<circle cx="882" cy="202" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<circle cx="893" cy="202" r="3" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<path d="M860 212 h117" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" />
+<path d="M907 223 l26 15 -26 15z" stroke-linecap="round" stroke-linejoin="round" fill="#63E9C8" stroke="none" stroke-width="2" />
+<path d="M919 272 v12m-28 0h56" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="4" />
+<text x="174" y="329" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">NAS 上的 RomM</text>
+<text x="174" y="363" font-size="20" fill="#BED0E2" font-weight="400" text-anchor="middle">存游戏、管存档</text>
+<text x="921" y="329" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">你手里的设备</text>
+<text x="921" y="363" font-size="20" fill="#63E9C8" font-weight="600" text-anchor="middle">处理按键，生成画面</text>
+<text x="546" y="215" font-size="22" fill="#F7FAF8" font-weight="500" text-anchor="middle">启动时加载游戏、核心和已有存档</text>
+<path d="M310 237 H784" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<path d="M772 227 L784 237 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<text x="546" y="311" font-size="22" fill="#F7FAF8" font-weight="500" text-anchor="middle">保存后同步新进度</text>
+<path d="M784 271 H310" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<path d="M322 261 L310 271 l12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#63E9C8" stroke-width="3" />
+<path d="M43 401 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" />
+<text x="44" y="455" font-size="26" fill="#FFCA76" font-weight="700" text-anchor="start">B    服务器串流</text>
+<text x="276" y="454" font-size="23" fill="#FFCA76" font-weight="600" text-anchor="start">Emulator Streaming</text>
+<rect x="889" y="427" width="180" height="38" rx="9" fill="#1A2C43" stroke="#41546C" stroke-width="1"/>
+<text x="979" y="453" font-size="19" fill="#FFCA76" font-weight="700" text-anchor="middle">需要额外部署</text>
+<rect x="128" y="499" width="94" height="93" rx="9" fill="#071326" stroke="#FFCA76" stroke-width="3"/>
+<rect x="139" y="511" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="521" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<rect x="177" y="518" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="139" y="536" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="546" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<rect x="177" y="543" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="139" y="561" width="72" height="19" rx="3" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<circle cx="149" cy="571" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<rect x="177" y="568" width="24" height="5" rx="2" fill="#41546C" stroke="none" stroke-width="2"/>
+<rect x="859" y="496" width="119" height="81" rx="7" fill="#071326" stroke="#BED0E2" stroke-width="3"/>
+<circle cx="871" cy="508" r="3" fill="#FF7466" stroke="none" stroke-width="2"/>
+<circle cx="882" cy="508" r="3" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<circle cx="893" cy="508" r="3" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<path d="M860 518 h117" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="2" />
+<path d="M907 529 l26 15 -26 15z" stroke-linecap="round" stroke-linejoin="round" fill="#BED0E2" stroke="none" stroke-width="2" />
+<path d="M919 578 v12m-28 0h56" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#BED0E2" stroke-width="4" />
+<text x="174" y="635" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">服务器上的模拟器</text>
+<text x="174" y="669" font-size="20" fill="#FFCA76" font-weight="600" text-anchor="middle">处理按键，生成画面</text>
+<text x="921" y="635" font-size="22" fill="#F7FAF8" font-weight="600" text-anchor="middle">你手里的设备</text>
+<text x="921" y="669" font-size="20" fill="#BED0E2" font-weight="400" text-anchor="middle">播放音视频，回传操作</text>
+<text x="546" y="521" font-size="22" fill="#F7FAF8" font-weight="500" text-anchor="middle">游玩全程持续发送画面和声音</text>
+<path d="M310 543 H784" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="3" />
+<path d="M772 533 L784 543 l-12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="3" />
+<text x="546" y="617" font-size="22" fill="#F7FAF8" font-weight="500" text-anchor="middle">每次按键都传回服务器</text>
+<path d="M784 577 H310" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="3" />
+<path d="M322 567 L310 577 l12 10" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#FFCA76" stroke-width="3" />
+</svg>

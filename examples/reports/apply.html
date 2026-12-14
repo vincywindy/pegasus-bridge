@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+    <title>Pegasus Bridge · 执行结果</title><style>
+    *{box-sizing:border-box} body{font:15px/1.65 system-ui,sans-serif;background:#f3f6f5;margin:0;color:#173735}
+    main{max-width:1400px;margin:auto;padding:32px 4%} header{padding:28px;background:#123b3b;color:white;border-radius:16px}
+    h1{margin:6px 0 14px;line-height:1.35} strong,header b{color:#96f2cf} b{font-variant-numeric:tabular-nums}
+    label{margin-left:16px} nav{margin:26px 0 14px} select,input{font:inherit;padding:8px;border:1px solid #c6d9d1;border-radius:6px}
+    section{overflow:auto;background:white;border-radius:12px} table{width:100%;text-align:left;border-collapse:collapse;min-width:820px}
+    td,th{padding:13px 14px;border-bottom:1px solid #e6efea;vertical-align:top}td:nth-child(3){width:36%}
+    td:nth-child(4),td:first-child{white-space:nowrap}th{background:#daebe5}summary{font-weight:600;cursor:pointer}
+    details,small{overflow-wrap:anywhere}small{color:#526c68}td:last-child{width:32%;overflow-wrap:anywhere}
+    td span{color:#006b54;font-weight:600}.skip,.error,li{color:#a23f20}footer{margin:16px 0;color:#42665e}
+    </style><main><header><strong>PEGASUS BRIDGE　/　ROMM</strong>
+    <h1>执行结果 · 4 条</h1><div>已跳过 <b>1</b>　已复制 <b>3</b></div>
+    预计新增 <b>24.00 MiB</b>　执行前可用 <b>216.75 GiB</b>
+    </header><ul></ul>
+    <nav><input type="search" placeholder="查找游戏、文件或警告" id="q">
+    <select id="p"><option value="">全部平台</option><option>gba</option></select>
+    <label><input type="checkbox" id="w"> 仅看备注和异常</label>　<output id="n"></output></nav>
+    <section><table><thead><tr><th>状态</th><th>平台</th><th>游戏与目标路径</th><th>估算</th><th>备注 / 原因</th></tr></thead>
+    <tbody><tr data-p="gba" data-w="0">
+        <td><span class="done">已复制</span></td><td>gba</td>
+        <td><details><summary>海岛探险</summary>Roms/GBA/metadata.pegasus.txt · L3<br>001.gba<br>海岛探险.gba  2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74</details>
+        <small>roms/gba/海岛探险.gba</small></td>
+        <td>8.00 MiB</td><td></td></tr><tr data-p="gba" data-w="1">
+        <td><span class="skip">已跳过</span></td><td>gba</td>
+        <td><details><summary>星轨列车</summary>Roms/GBA/metadata.pegasus.txt · L7<br>002.gba<br></details>
+        <small></small></td>
+        <td>0.00 B</td><td>文件缺失、为空或不可读 002.gba</td></tr><tr data-p="gba" data-w="0">
+        <td><span class="done">已复制</span></td><td>gba</td>
+        <td><details><summary>灯塔物语</summary>Roms/GBA/metadata.pegasus.txt · L10<br>003.gba<br>灯塔物语.gba  2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74</details>
+        <small>roms/gba/灯塔物语.gba</small></td>
+        <td>8.00 MiB</td><td></td></tr><tr data-p="gba" data-w="0">
+        <td><span class="done">已复制</span></td><td>gba</td>
+        <td><details><summary>猫咪快递</summary>Roms/GBA/metadata.pegasus.txt · L13<br>004.gba<br>猫咪快递.gba  2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74</details>
+        <small>roms/gba/猫咪快递.gba</small></td>
+        <td>8.00 MiB</td><td></td></tr></tbody></table></section>
+    <footer>点击游戏名查看来源行号、文件和已计算的 SHA-256。预览不校验完整内容。估算不含 XML、文件系统开销和可能的重复封面差额。报告含本地文件名，请勿公开上传。</footer>
+    </main><script>
+    const el=id=>document.getElementById(id), rows=[...document.querySelectorAll('tbody tr')];
+    function filter(){let count=0;const term=el('q').value.toLowerCase();
+      for(const r of rows){r.hidden=(el('w').checked&&r.dataset.w==='0')||
+        (el('p').value&&el('p').value!==r.dataset.p)||!r.textContent.toLowerCase().includes(term);
+        if(!r.hidden)count++}el('n').textContent=count+' 条'}
+    document.addEventListener('input',filter);filter()
+    </script></html>

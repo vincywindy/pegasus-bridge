@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 545" width="1120" height="545" role="img" aria-label="Argosy 初次启动时，选对这三项" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>Argosy 初次启动时，选对这三项</title>
+<defs>
+<pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.15" fill="#34455E"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="545" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="545" rx="20" fill="url(#p)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1120" height="95" rx="20" fill="#101C2F" stroke="none" stroke-width="2"/>
+<path d="M43 94 H1077" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#41546C" stroke-width="1" />
+<text x="42" y="62" font-size="30" fill="#63E9C8" font-weight="700" text-anchor="start">03</text>
+<text x="105" y="61" font-size="31" fill="#F7FAF8" font-weight="700" text-anchor="start">Argosy 初次启动时，选对这三项</text>
+<text x="1075" y="58" font-size="19" fill="#BED0E2" font-weight="700" text-anchor="end" font-family="Consolas, Menlo, monospace">PEGASUS BRIDGE</text>
+<rect x="45" y="180" width="542" height="284" rx="50" fill="#87B9FF" stroke="none" stroke-width="2"/>
+<rect x="55" y="190" width="522" height="261" rx="41" fill="#1A2C43" stroke="none" stroke-width="2"/>
+<rect x="123" y="201" width="386" height="238" rx="15" fill="#071326" stroke="#41546C" stroke-width="3"/>
+<circle cx="89" cy="259" r="20" fill="#41546C" stroke="#071326" stroke-width="5"/>
+<path d="M73 351H105M89 335V367" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#071326" stroke-width="12" />
+<circle cx="543" cy="361" r="19" fill="#41546C" stroke="#071326" stroke-width="5"/>
+<circle cx="543" cy="238" r="8" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<circle cx="543" cy="278" r="8" fill="#87B9FF" stroke="none" stroke-width="2"/>
+<circle cx="523" cy="258" r="8" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<circle cx="563" cy="258" r="8" fill="#FF7466" stroke="none" stroke-width="2"/>
+<text x="148" y="239" font-size="18" fill="#63E9C8" font-weight="700" text-anchor="start">ARGOSY</text>
+<text x="483" y="239" font-size="16" fill="#BED0E2" font-weight="500" text-anchor="end" font-family="Consolas, Menlo, monospace">SETUP</text>
+<text x="148" y="282" font-size="25" fill="#F7FAF8" font-weight="700" text-anchor="start">Sign in to RomM</text>
+<rect x="146" y="306" width="338" height="42" rx="5" fill="#1A2C43" stroke="#41546C" stroke-width="1"/>
+<text x="160" y="333" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">http://192.168.1.20:8080</text>
+<rect x="146" y="371" width="338" height="44" rx="6" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<text x="315" y="400" font-size="20" fill="#071326" font-weight="700" text-anchor="middle">Continue</text>
+<text x="318" y="507" font-size="19" fill="#BED0E2" font-weight="400" text-anchor="middle">向导示意图   /   IP 和端口换成自己的</text>
+<circle cx="664" cy="161" r="20" fill="#63E9C8" stroke="none" stroke-width="2"/>
+<text x="664" y="168" font-size="21" fill="#071326" font-weight="700" text-anchor="middle">1</text>
+<text x="700" y="169" font-size="25" fill="#F7FAF8" font-weight="700" text-anchor="start">Sign in to RomM</text>
+<text x="700" y="209" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start">用网页玩游戏的账号批准配对</text>
+<circle cx="664" cy="288" r="20" fill="#87B9FF" stroke="none" stroke-width="2"/>
+<text x="664" y="295" font-size="21" fill="#071326" font-weight="700" text-anchor="middle">2</text>
+<text x="700" y="296" font-size="25" fill="#F7FAF8" font-weight="700" text-anchor="start">Game folder</text>
+<text x="700" y="336" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start">选择掌机上可写的本地目录</text>
+<circle cx="664" cy="415" r="20" fill="#FFCA76" stroke="none" stroke-width="2"/>
+<text x="664" y="422" font-size="21" fill="#071326" font-weight="700" text-anchor="middle">3</text>
+<text x="700" y="423" font-size="25" fill="#F7FAF8" font-weight="700" text-anchor="start">Sync saves</text>
+<text x="700" y="463" font-size="21" fill="#BED0E2" font-weight="400" text-anchor="start">允许下载进度和退出后回传</text>
+</svg>

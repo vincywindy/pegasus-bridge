@@ -1,0 +1,56 @@
+# Fresh installation only. Run from this directory, not the bridge root.
+name: pegasus-romm
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: romm
+      MARIADB_USER: romm
+      MARIADB_PASSWORD: "${DB_PASSWORD:?Set a new DB_PASSWORD in .env}"
+      MARIADB_ROOT_PASSWORD: "${DB_ROOT_PASSWORD:?Set a separate DB_ROOT_PASSWORD in .env}"
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+  romm:
+    image: rommapp/romm:5.5.2
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_NAME: romm
+      DB_USER: romm
+      DB_PASSWD: "${DB_PASSWORD:?Set a new DB_PASSWORD in .env}"
+      ROMM_AUTH_SECRET_KEY: "${AUTH_SECRET:?Generate AUTH_SECRET in .env with openssl rand -hex 32}"
+      TZ: "${TZ:-Asia/Shanghai}"
+    ports:
+      - "${NAS_IP:?Set the LAN IPv4 address of this NAS}:${ROMM_PORT:-8080}:8080"
+    volumes:
+      - type: bind
+        source: "${ROMM_LIBRARY:?Set the absolute NAS path to library, not roms}"
+        target: /romm/library
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${ROMM_ASSETS:?Set the path for saves and states}"
+        target: /romm/assets
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${ROMM_CONFIG:?Set the path for config.yml's directory}"
+        target: /romm/config
+        bind:
+          create_host_path: false
+      - resources:/romm/resources
+      - cache:/redis-data
+volumes:
+  db:
+  resources:
+  cache:

@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!pegasus_bridge/
+!pegasus_bridge/*.py
+**/__pycache__/
+**/*.pyc

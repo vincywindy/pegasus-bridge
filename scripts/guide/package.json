@@ -1,0 +1,8 @@
+{
+  "name": "pegasus-bridge-guide",
+  "private": true,
+  "description": "Build the offline Pegasus Bridge guide for releases",
+  "dependencies": {
+    "markdown-it": "15.0.3"
+  }
+}
